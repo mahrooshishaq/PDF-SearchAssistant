@@ -19,7 +19,7 @@ This project uses **LangChain**, **FAISS**, and **OpenAI** to implement a **Retr
 
 Here's how the assistant works internally:
 
-1. **Upload PDF** → You provide a PDF file (a sample PDF is already included in this repo: `sample.pdf`)
+1. **Upload PDF** → You provide a PDF file (a sample PDF is already included in this repo: `uploaded.pdf`)
 2. **Text Extraction** → The app extracts text from all pages
 3. **Chunking** → The text is split into smaller chunks for efficient retrieval
 4. **Embeddings** → Each chunk is converted into a numerical vector (embedding) using OpenAI
@@ -36,7 +36,7 @@ Here's how the assistant works internally:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/pdf-search-assistant.git
+git clone https://github.com/mahrooshishaq/PDF-SearchAssistant.git
 cd pdf-search-assistant
 ```
 
@@ -80,12 +80,12 @@ The app will open at: http://localhost:8501
 
 ## 📄 Sample PDF Included
 
-This repo includes a sample PDF (`sample.pdf`).  
+This repo includes a sample PDF (`uploaded.pdf`) about Agentic AI.  
 You can upload this file in the app and try asking questions such as:
 
-- "Which tools are required to compile a .tex file into a .pdf file?"
-- "What is the purpose of ghostscript according to this document?"
-- "How should I include chapters in my main LaTeX document?"
+- "What is the document about?"
+- "What capabilities make Agentic AI able to operate effectively?"
+- "How does Agentic AI adapt to new situations without human guidance?"
 
 ---
 
